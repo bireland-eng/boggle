@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="boggle/boggle.vcxproj" Id="7cd71677-773f-41f3-a4c5-3802ffb2c852" />
+</Solution>
